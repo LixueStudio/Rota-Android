@@ -1,0 +1,47 @@
+plugins {
+    id 'com.android.application' // AGP 9 compiles Kotlin itself
+}
+
+// Release signing: keystore.properties in this folder (never committed).
+def signing = new Properties()
+def signingFile = rootProject.file('keystore.properties')
+if (signingFile.exists()) signingFile.withInputStream { signing.load(it) }
+
+android {
+    namespace = 'com.rota.browser'
+    compileSdk = 37
+
+    defaultConfig {
+        applicationId = 'com.rota.browser'
+        minSdk = 26
+        targetSdk = 36
+        versionCode = 5
+        versionName = '1.3.1'
+    }
+    signingConfigs {
+        if (signing.storeFile) {
+            release {
+                storeFile = rootProject.file(signing.storeFile)
+                storePassword = signing.storePassword
+                keyAlias = signing.keyAlias
+                keyPassword = signing.keyPassword
+            }
+        }
+    }
+    buildTypes {
+        debug { applicationIdSuffix = '.debug' }
+        release {
+            signingConfig = signingConfigs.findByName('release')
+            minifyEnabled = true
+            shrinkResources = true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'rota.pro'
+        }
+    }
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+    buildFeatures { buildConfig = true }
+    dependenciesInfo { includeInApk = false }
+    lint { checkReleaseBuilds = false }
+}

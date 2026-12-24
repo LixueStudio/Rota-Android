@@ -1,0 +1,11 @@
+<resources>
+    <!-- The same as in values/, without the grey veil Android 10-14 would lay behind the three buttons -->
+    <style name="Rota" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/start_bg</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:enforceNavigationBarContrast">false</item>
+        <item name="android:enforceStatusBarContrast">false</item>
+    </style>
+</resources>

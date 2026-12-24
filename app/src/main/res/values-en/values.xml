@@ -1,0 +1,5 @@
+<resources>
+    <string name="search_with">Search in Rota</string>
+    <string name="sc_new">New tab</string>
+    <string name="sc_private">Private tab</string>
+</resources>

@@ -1,0 +1,5 @@
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="new" android:enabled="true" android:icon="@mipmap/ic_launcher" android:shortcutShortLabel="@string/sc_new">
+        <intent android:action="com.rota.browser.NEW_TAB" android:targetPackage="com.rota.browser" android:targetClass="com.rota.browser.BrowserActivity"/>
+    </shortcut>
+</shortcuts>

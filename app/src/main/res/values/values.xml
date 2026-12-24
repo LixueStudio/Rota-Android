@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name" translatable="false">Rota</string>
+    <string name="app_private" translatable="false">Rota Gizli</string>
+    <string name="search_with">Rota’da ara</string>
+    <string name="sc_new">Yeni sekme</string>
+    <string name="sc_private">Gizli sekme</string>
+    <style name="Rota" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/start_bg</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+    <!-- WebView darkens pages only when its own context is a dark theme -->
+    <style name="WebLight" parent="android:Theme.Material.Light.NoActionBar"/>
+    <style name="WebDark" parent="android:Theme.Material.NoActionBar"/>
+    <color name="start_bg">#13121c</color>
+</resources>

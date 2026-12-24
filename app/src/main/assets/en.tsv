@@ -1,0 +1,943 @@
+%s %s kullanmak istiyor	%s wants to use %s
+%s atlandı	%s skipped
+%s açılsın mı?	Open %s?
+%s bir daha kullanılamaz; dosyası sende duruyorsa yeniden ekleyebilirsin.	%s can't be used any more; you can add it again if you still have its file.
+%s dakika	%s minutes
+%s dakika daha dayanabilirsin.	You can hold out for another %s minutes.
+%s dakika kaldı	%s minutes left
+%s dakika kaldı. Bitirmek için dokun	%s minutes left. Tap to end it
+%s dk	%s min
+%s dk okuma	%s min read
+%s dk önce	%s min ago
+%s eklendi	%s added
+%s gizli sekme	%s private tabs
+%s grubuna ekle	Add to %s
+%s gün önce	%s days ago
+%s ile ara	Search with %s
+%s ile ara veya adres yaz	Search with %s or type an address
+%s ile eşitlendi	Synced with %s
+%s ile şifreli bağlantı kurulamadı.	Couldn't make an encrypted connection to %s.
+%s için koyduğun günlük sınıra ulaştın.	You reached the daily limit you set for %s.
+%s kaldırıldı	%s removed
+%s karakter	%s characters
+%s kart geri yüklendi	%s cards restored
+%s kart ve anahtarı bu telefondan silinir. Geri alınamaz.	%s cards and their key are deleted from this phone. This can't be undone.
+%s konumunu görmek istiyor	%s wants to see your location
+%s korumalı video oynatmak istiyor	%s wants to play protected video
+%s kullanıcı adı ve şifre istiyor	%s asks for a user name and password
+%s kural	%s rules
+%s olduğunu söyleyen site bunu kanıtlayamıyor. Biri bağlantını izliyor olabilir. Burada şifre ya da kart bilgisi yazma.	This site says it is %s but can't prove it. Someone may be watching your connection. Don't type passwords or card details here.
+%s sa %s dk	%s h %s min
+%s sa önce	%s h ago
+%s sekme	%s tabs
+%s sekme bekliyor	%s tabs waiting
+%s sekme kapanacak. Son 15 tanesini geri açabilirsin.	%s tabs will close. You can reopen the last 15.
+%s sekme kapanır	%s tabs will close
+%s seni Rota’nın dışına götürmek istiyor.	%s wants to take you out of Rota.
+%s seni ev ağındaki %s adresine göndermek istiyor. Bunu sen istemediysen açma.	%s wants to send you to %s on your home network. Don't open it unless you asked for it.
+%s sitesine yazılacak	Goes to %s
+%s sitesine yazılacaklar	What goes to %s
+%s tam ekranda · çıkmak için geri	%s is full screen · press back to leave
+%s telefondan silinecek.	%s will be deleted from the phone.
+%s yalnız şifresiz açılıyor: aynı ağdakiler yazdıklarını görebilir. Şifre ya da kart bilgisi yazma.	%s only opens unencrypted: others on the same network can see what you type. Don't enter passwords or card details.
+%s yeni yer imi geldi	%s new bookmarks arrived
+%s yerde aynı şifre	Same password in %s places
+%s çocuk modunda açılmıyor.	%s doesn't open in child mode.
+%s öğe gizlendi	%s hidden
+%s şifre aktarıldı	%s passwords imported
+%s şifre sızıntılarda bulundu: hemen değiştir	%s passwords were found in leaks: change them now
+%s şifre zayıf ya da birden çok yerde kullanılmış	%s passwords are weak or used in more than one place
+%s şu anda yanıt vermiyor.	%s isn't responding right now.
+%s, %s dakika daha kapalı. İstersen Menü → Araçlar → Odak modu’ndan bitirebilirsin.	%s stays closed for another %s minutes. You can end it in Menu → Tools → Focus mode.
+(kullanıcı adı yok)	(no username)
+1 dakikadan az	Less than a minute
+1 saat sonra	In 1 hour
+1 saatliğine izin ver	Allow for one hour
+1,5 saat	1.5 hours
+25 dakika	25 minutes
+3 saat	3 hours
+3 saat sonra	In 3 hours
+30 dakika eklendi	30 minutes added
+50 dakika	50 minutes
+6 saatte bir	Every 6 hours
+Abone ol hatırlatması	Subscribe reminder
+Ad	Name
+Ad (örn. Hollanda)	Name (e.g. Netherlands)
+Ad (örn. YouTube)	Name (e.g. YouTube)
+Ad soyad	Full name
+Ad, telefon ve adresini ekle	Add your name, phone and address
+Adres	Address
+Adres (örn. youtube.com)	Address (e.g. youtube.com)
+Adres çubuğu	Address bar
+Adres çubuğu altta	Address bar at the bottom
+Adres çubuğu hesap da yapar: 12*8, 100 dolar kaç tl, 5 km to mil, 30 c to f, #ff8800	The address bar also calculates: 12*8, 100 usd to try, 5 km to mi, 30 c to f, #ff8800
+Adres çubuğuna yaz: !y YouTube’da, !w Vikipedi’de, !m haritada arar	Type in the address bar: !y searches YouTube, !w Wikipedia, !m the map
+Adrese git	Go to address
+Adresi düzenle	Edit address
+Adresi kopyala	Copy address
+Adresin karekodunu göster	Show the address as a QR code
+Adını değiştir	Rename
+Aktardığın CSV dosyası şifresizdir: onu açan herkes bütün şifrelerini görür. Silmek ister misin?	The CSV file you imported isn't encrypted: anyone who opens it sees all your passwords. Delete it?
+Alındığı sayfayı aç	Open the page it came from
+Ana ekran uygulaman buna izin vermiyor	Your home screen app doesn't allow this
+Ana ekrana ekle	Add to home screen
+Ana sayfa	Home
+Ana sayfaya dön	Back to home
+Anahtarı da yok edilir; geri alınamaz	Their key is destroyed too; this can't be undone
+Android sürümü	Android version
+Ara	Search
+Ara veya adres yaz	Search or type an address
+Arama	Search
+Arama motoru	Search engine
+Arama motoru, öneriler, kısa yollar	Search engine, suggestions, shortcuts
+Arama önerileri	Search suggestions
+Aramalar güvenli olur, yetişkin siteleri açılmaz, gizli sekme kapanır. Ayarlar, şifreler ve geçmiş silme PIN ister. PIN’i unutursan tek yol Rota’yı silip yeniden kurmaktır.	Searches are safe, adult sites don't open and private tabs are off. Settings, passwords and clearing history need the PIN. If you forget it, the only way is to reinstall Rota.
+Aramanın başına yaz. Örnek: !y kedi videoları	Type it before your search. Example: !y cat videos
+Araçlar	Tools
+Arka plan	Background
+Arka plan, saat, hava, yapılacaklar, döviz	Background, clock, weather, to-do, rates
+Arka planda aç	Open in background
+Arka planda açıldı	Opened in background
+Arkaya al	Move back
+Artıya dokun, sevdiğin haber sitelerini ekle: yeni yazıları tek listede gör. Reklamsız, algoritmasız.	Tap the plus and add the news sites you like: see what's new in one list. No ads, no algorithm.
+Artıya dokunup not yaz. Sayfada seçtiğin yazıyı da “Not al” ile buraya koyabilirsin.	Tap the plus to write a note. You can also put text you selected on a page here with “Take note”.
+Ayarlar	Settings
+Ayarlardaki gibi	Same as in settings
+Az bulutlu	Mostly clear
+Aç	Open
+Açmak için dokun	Tap to turn on
+Açmak için düğmeye dokun	Tap the button to switch it on
+Açmak için önce bir sunucu ekle; ücretsizi de var	Add a server first; there are free ones too
+Açık	Light
+Açık renkli siteleri de koyu gösterir	Shows light sites dark too
+Açık sekme yok	No open tabs
+Açık sekmeleri bir adla sakla	Save open tabs under a name
+Açık sekmeleri kaydet	Save open tabs
+Açık sekmelerin kalır	Your open tabs stay
+Açık sekmelerini bir adla sakla, sonra hepsini tek dokunuşla geri aç.	Save your open tabs under a name and open them all again with one tap.
+Açık sekmeye geç	Switch to open tab
+Açılamadı: %s	Couldn't open: %s
+Açılır pencere engellendi	Pop-up blocked
+Açılır pencereleri engelle	Block pop-ups
+Açılıyor…	Opening…
+Açılışta	On start
+Açılışta her şeyi sil	Clear everything on start
+Açınca sitelerde ne kadar kaldığın burada görünür	Once it is on, you see here how long you spend on sites
+Aşağı çekince yenile	Pull down to refresh
+Bakman gereken yerler var	A few things need a look
+Baktığın ürünlerin fiyatını yazar; yalnız bu telefonda durur	Notes the price of products you look at; stays on this phone
+Bakılamadı: internet yok	Couldn't check: no internet
+Bakılamadı: internet yok ya da bağlantı bekleniyor	Couldn't check: no internet or waiting for a connection
+Bakılıyor…	Looking…
+Basitçe anlat	Explain simply
+Bağlan	Connect
+Bağlantı	Connection
+Bağlantı bekleniyor	Waiting for connection
+Bağlantı gelince sayfa kendiliğinden açılır.	The page opens by itself when you're back online.
+Bağlantı şifreli değil: burada şifre ya da kart bilgisi yazma.	The connection isn't encrypted: don't type passwords or card details here.
+Bağlantı şifreli.	The connection is encrypted.
+Bağlantılar Rota’da açılsın	Open links in Rota
+Bağlantılar hep Rota’da açılsın mı?	Always open links in Rota?
+Bağlantılardaki utm, fbclid gibi ekleri siler	Removes utm, fbclid and the like from links
+Bağlantın korunuyor	Your connection is protected
+Bağlantını gizle, vekil sunucu, özel DNS	Hide your connection, proxy, private DNS
+Bağlantıyı indir	Download link
+Bağlantıyı kopyala	Copy link
+Bağlantıyı paylaş	Share link
+Bağlanıyor…	Connecting…
+Bağlı: %s	Connected: %s
+Başka bir VPN açık	Another VPN is on
+Başka bir VPN açıldı ya da izin geri alındı	Another VPN was switched on or the permission was taken back
+Başka bir sitenin şifresi	Another site's password
+Başka bir telefon okutup açabilir	Another phone can scan it to open the page
+Başka bir uygulama açılsın mı?	Open another app?
+Başka tarayıcıdan aktar	Import from another browser
+Başla	Start
+Başlat	Start
+Bellek tasarrufu	Memory saver
+Bildirim izni olmadan hatırlatamam	I can't remind you without permission for notifications
+Bilgilerim	My details
+Bilgilerimi doldur	Fill in my details
+Bilgilerin kaydedildi	Your details are saved
+Bilgisayar	Computer
+Bilgisayar aranıyor… (en çok yarım dakika)	Looking for the computer… (up to half a minute)
+Bilgisayar açık ve aynı Wi-Fi’de mi? Rota açık olmalı ve eşitleme açık kalmalı. Windows güvenlik duvarı sorarsa izin ver.	Is the computer on and on the same Wi-Fi? Rota must be running with sync on. If Windows Firewall asks, allow it.
+Bilgisayar bulunamadı	Computer not found
+Bilgisayardaki Rota’da Ayarlar → Cihazlar bölümünde yazar.	Shown in Rota on the computer under Settings → Devices.
+Bilgisayardaki Rota’nın kullandığı VPN. Kendi uygulaması var: kur, orada aç; Rota da onu kullanır	The VPN Rota uses on the computer. It has its own app: install it, switch it on there; Rota uses it too
+Bilgisayardaki Rota’nın sekmeleri ve yer imleri	Tabs and bookmarks of Rota on your computer
+Bilgisayardaki kod farklı: yeniden eşleştir	The computer has a different code: pair again
+Bilgisayardaki sekmeler	Tabs on the computer
+Bilgisayarla eşitle	Sync with computer
+Bilgisayarım	My computer
+Bilgisayarın adresi	Computer's address
+Bilgisayarın adresini yaz	Type the computer's address
+Bilgisayarındaki Rota ile bu telefon aynı Wi-Fi’deyken açık sekmeleri görür, yer imlerini birleştirir. Hiçbir sunucu yok; veriler iki cihaz arasında şifreli gider.\n\n1. Bilgisayarda Rota’yı aç: Ayarlar → Cihazlar → eşitleme kodu oluştur.\n2. Çıkan kodu buraya yaz.	While this phone and Rota on your computer share the same Wi-Fi, they see each other's tabs and merge bookmarks. There is no server; data goes encrypted between the two devices.\n\n1. Open Rota on the computer: Settings → Devices → create a pairing code.\n2. Type that code here.
+Bir adla sakla, sonra hepsini geri aç	Save under a name, open them all later
+Bir sayfa, ev ağındaki %s cihazına gizlice veri göndermek istedi.	A page tried to secretly send data to the device %s on your home network.
+Bir sayfadayken Menü → Araçlar → Sonra hatırlat.	On a page: Menu → Tools → Remind me later.
+Bir sitede giriş yapamazsan kapatmayı dene	Try turning this off if you can't sign in to a site
+Bir sitede kart yazınca	When you type a card on a site
+Bir siteye giriş yapınca Rota şifreni kaydetmeyi sorar. Başka tarayıcıdan da aktarabilirsin.	When you sign in to a site, Rota offers to save the password. You can also import from another browser.
+Bir ürün sayfasında Menü → Araçlar → Fiyatı düşünce haber ver. Baktığın ürünlerin fiyatı da burada birikir; yalnız bu telefonda durur.	On a product page: Menu → Tools → Tell me when it gets cheaper. Prices of products you look at also collect here; they stay on this phone.
+Biraz sonra yeniden dene.	Try again in a while.
+Birazdan bakılacak	First look coming up
+Bitir	End it
+Bitiş	End
+Bitti	Done
+Boş cüzdan aç	Open an empty wallet
+Boş kasa aç	Start an empty vault
+Bu adres karekod için çok uzun	This address is too long for a QR code
+Bu adreste haber akışı bulunamadı	No news feed found at this address
+Bu akşam	This evening
+Bu bağlantıyı açacak bir uygulama yok	No app can open this link
+Bu bir WireGuard dosyası değil	This isn't a WireGuard file
+Bu dosya bir Rota yedeği değil	This file isn't a Rota backup
+Bu dosya bir program. Yalnızca güvendiğin bir siteden geliyorsa indir.	This file is a program. Download it only from a site you trust.
+Bu dosya indirilemiyor	This file can't be downloaded
+Bu dosyada şifre bulunamadı	No passwords found in this file
+Bu dosyayı açacak bir uygulama yok	No app can open this file
+Bu dosyayı sana güvendiğin biri vermediyse ekleme: sunucunun sahibi hangi sitelere girdiğini görebilir.	Don't add this file unless it comes from someone you trust: the server's owner can see which sites you visit.
+Bu koruma açık	This protection is on
+Bu metin Google Gemini’ye gönderilsin mi?	Send this text to Google Gemini?
+Bu resim açılamadı	Couldn't open this picture
+Bu sayfa	This page
+Bu sayfa belleği doldurmuş ya da bir hataya takılmış olabilir.	The page may have run out of memory or hit an error.
+Bu sayfa şifreyi korumasız gönderiyor; Rota burada şifre doldurmaz.	This page sends passwords unprotected; Rota doesn't fill them in here.
+Bu sayfada %s istek engellendi	%s requests blocked on this page
+Bu sayfada okunabilir bir yazı yok	No readable text on this page
+Bu sayfada okunacak bir yazı bulunamadı	No article found on this page
+Bu sayfada video bulamadım	I found no video on this page
+Bu site güvenli bağlantı vermiyor	This site has no safe connection
+Bu site için hiç sorma	Never ask for this site
+Bu site kapalı	This site is closed
+Bu sitede açık	On for this site
+Bu sitede kapalı	Off for this site
+Bu sitede yazı boyu	Text size on this site
+Bu sitenin güvenlik belgesi geçersiz	This site's certificate isn't valid
+Bu sitenin verilerini sil	Delete this site's data
+Bu sitenin çerezlerini silmek işe yarayabilir.	Deleting this site's cookies may help.
+Bu sürümde neler yeni	What's new in this version
+Bu sırada açılmayacak siteler	Sites that won't open meanwhile
+Bu şifre %s için kayıtlı, ama sen %s sayfasındasın. Sahte bir site olmadığından eminsen doldur.	This password is saved for %s, but you are on %s. Fill it in only if you are sure this isn't a fake site.
+Bugün	Today
+Bugün 30 dakika daha ver	Give 30 more minutes today
+Bugün kalan süre: %s dakika	Time left today: %s minutes
+Bugünlük süre doldu	Time is up for today
+Bunu kullan	Use this
+Bunu şimdi hatırlatmamı istemiştin	You asked me to remind you of this now
+Bunun için büyüğünün PIN’i gerekiyor.	This needs a grown-up's PIN.
+Burada gezdiklerin geçmişe yazılmaz. Pencereyi kapatınca çerezler ve site verileri silinir.\n\nİndirdiğin dosyalar ve eklediğin yer imleri kalır. İnternet sağlayıcın ve gezdiğin siteler seni yine görebilir.	Pages you visit here aren't added to history. Cookies and site data are deleted when you close the window.\n\nDownloads and bookmarks stay. Your internet provider and the sites you visit can still see you.
+Bütün internet trafiği bu sunucudan geçer.	All internet traffic goes through this server.
+Bütün kartlar silinsin mi?	Delete all cards?
+Bütün kartları sil	Delete all cards
+Bütün korumalar tek yerde	All protections in one place
+Bütün korumaların durumu tek yerde	The state of all protections in one place
+Bütün sekmeler kapatılsın mı?	Close all tabs?
+Bütün sekmeleri kapat	Close all tabs
+Bütün sitelerden çıkış yapmış olursun	You will be signed out everywhere
+Bütün telefon	The whole phone
+Büyük	Large
+Canlı gökyüzü	Live sky
+Canlılık	Vividness
+Chrome, Edge, Opera, Firefox ya da Bitwarden’ın verdiği CSV dosyası	The CSV file from Chrome, Edge, Opera, Firefox or Bitwarden
+Cloudflare’in deneme sunucusuyla ölçülür; yaklaşık 40 MB harcar.	Measured with Cloudflare's test server; uses about 40 MB.
+Daha büyük	Larger
+Denetle	Check
+Devam	Next
+Devam et	Keep going
+Değişen bir şey yok	Nothing has changed
+Dikkatini dağıtan siteler bir süre açılmasın	Distracting sites stay closed for a while
+Dil	Language
+Dokun: liste boşaltılır, dosyayı yeniden eklersin	Tap: the list is emptied and you add the file again
+Dolar, avro ve sterlin kaç lira	Dollar, euro and pound in lira
+Doldur	Fill in
+Doldurmadan önce kilidi sor	Ask for the lock before filling in
+Dosya adı	File name
+Dosya artık yok	The file is gone
+Dosya bozulmuş ya da telefonun anahtarı değişmiş. Boş bir cüzdan açıp kartlarını yeniden ekleyebilirsin.	The file is damaged or the phone's key has changed. You can open an empty wallet and add your cards again.
+Dosya indirilsin mi?	Download file?
+Dosya kaydedilemedi	Couldn't save the file
+Dosya okunamadı	Couldn't read the file
+Dosya seç	Choose a file
+Dosya seçici açılamadı	Couldn't open the file picker
+Dosya silindi	File deleted
+Dosya silinemedi: İndirilenler klasöründen kendin sil	Couldn't delete the file: delete it yourself from Downloads
+Dosya silinsin mi?	Delete file?
+Dosya yöneticisi bulunamadı	No file manager found
+Dosyada sunucu anahtarı (PublicKey) yok ya da bozuk	The server key (PublicKey) in the file is missing or damaged
+Dosyada özel anahtar (PrivateKey) yok ya da bozuk	The private key (PrivateKey) in the file is missing or damaged
+Dosyadaki AllowedIPs okunamadı	The AllowedIPs in the file couldn't be read
+Dosyadaki adres (Address) okunamadı	The address (Address) in the file couldn't be read
+Dosyayı sil	Delete file
+Durdur	Stop
+Döviz kurları	Exchange rates
+Dün	Yesterday
+Düz yazı tipi	Sans-serif font
+Düzenle	Edit
+E-posta	Email
+Ekle	Add
+Ekran görüntüsü alınamadı	Couldn't take the screenshot
+Ekran kilidi kur	Set a screen lock
+Ekran kilidini kaldırıp yeniden kurduysan telefonun çipi kart anahtarını bilerek yok etmiştir. Kartları silip yeniden ekle.	If you removed the screen lock and set it up again, the phone's chip has destroyed the card key on purpose. Delete the cards and add them again.
+En az 4 rakam	At least 4 digits
+En az 8 karakter olmalı	At least 8 characters
+En büyük	Largest
+En düşük %s · en yüksek %s	Lowest %s · highest %s
+En çok %s sayfa izlenebilir	At most %s pages can be watched
+Engelleme	Blocking
+Engelleme listeleri: EasyList, EasyPrivacy, AdGuard Türkçe, Fanboy. Okuma modu: Mozilla Readability (Apache 2.0).	Filter lists: EasyList, EasyPrivacy, AdGuard Turkish, Fanboy. Reader view: Mozilla Readability (Apache 2.0).
+Engelleme listeleri: EasyList, EasyPrivacy, AdGuard Türkçe, Fanboy. Okuma modu: Mozilla Readability (Apache 2.0). Sponsor atlama: SponsorBlock. Hava durumu: Open-Meteo.	Blocking lists: EasyList, EasyPrivacy, AdGuard Turkish, Fanboy. Reader mode: Mozilla Readability (Apache 2.0). Sponsor skipping: SponsorBlock. Weather: Open-Meteo.
+Engelleme listelerini güncelle	Update filter lists
+Engelleme, güvenli bağlantı, izlenme, temizlik	Blocking, safe connection, tracking, cleaning
+Engelleniyor	Blocked
+Ev ağı korundu	Home network protected
+Ev ağındaki bir cihaz açılsın mı?	Open a device on your home network?
+Ev ağını koru	Protect home network
+Evet	Yes
+Eşleşmeyi kaldır	Unpair
+Eşleştir	Pair
+Eşleştirildi	Paired
+Firma	Company
+Fiyat geçmişi	Price history
+Fiyat geçmişi silinsin mi?	Clear the price history?
+Fiyat geçmişi tut	Keep price history
+Fiyat geçmişini sil	Clear price history
+Fiyatlar ve takip	Prices and following
+Fiyatı düştü	Price dropped
+Fiyatı düşünce	When cheaper
+Fiyatı düşünce haber ver	Tell me when it gets cheaper
+Fiyatı düşünce haber veririm	I'll tell you when it gets cheaper
+Formlar için bilgilerim	My details for forms
+Fırtına	Storm
+Gece	Night
+Gece Moru	Night purple
+Gece modu	Night mode
+Gece modu açık: sayfalar koyu	Night mode on: pages are dark
+Gece modu bu sitede açık	Night mode on this site
+Gece modu kapalı	Night mode off
+Gelişmiş	Advanced
+Gemini’ye sor	Ask Gemini
+Gemini’yi aç	Open Gemini
+Genel	General
+Geri	Back
+Geri al	Undo
+Geri dön	Go back
+Geri yükle	Restore
+Geri yüklendi: %s yer imi, %s şifre	Restored: %s bookmarks, %s passwords
+Gerçek adresin bir an bile görünmez; Rota bağlantı dönene kadar bekler	Your real address never shows, not even for a moment; Rota waits until the connection is back
+Gezdiğin sayfalar burada görünür	Pages you visit appear here
+Gezinme verilerini sil	Delete browsing data
+Geç	Switch
+Geçerli bir adres yaz	Type a valid address
+Geçmiş	History
+Geçmişi temizle	Clear history
+Geçmişten sil	Delete from history
+Gideceği site: %s	It leads to: %s
+Giriş	Intro
+Giriş yap	Sign in
+Gizlediğin öğeleri geri getir	Bring back what you hid
+Gizlemek istediğin yere dokun	Tap what you want to hide
+Gizli	Private
+Gizli sekme	Private tab
+Gizli sekme Android 9 ve üstünde çalışır	Private tabs need Android 9 or later
+Gizli sekmede aç	Open in private tab
+Gizlilik ve koruma	Privacy and protection
+Gizliyi kapat	Close private
+Google Güvenli Tarama bu siteyi zararlı olarak işaretlemiş.	Google Safe Browsing marked this site as harmful.
+Grafit	Graphite
+Grubu dağıt	Ungroup
+Grubu kapat	Close group
+Grubun adı	Group name
+Grup	Group
+Gruptan çıkar	Remove from group
+Gönder	Send
+Görünüm	Appearance
+Göster	Show
+Gül	Rose
+Gün Batımı	Sunset
+Günaydın	Good morning
+Güncel	Up to date
+Güncelle	Update
+Güncelleniyor…	Updating…
+Günde bir	Once a day
+Günlük süre: %s dakika	Daily time: %s minutes
+Günlük sınır: süre dolunca Rota haber verir.	Daily limit: Rota tells you when the time is up.
+Güvenli arama, yetişkin siteleri kapalı, günlük süre	Safe search, no adult sites, daily time
+Güvenli bağlantı kurulamadı	Couldn't connect securely
+Güvenlik merkezi	Security centre
+Güvensiz siteden önce sor	Ask before an unsafe site
+Güzel	Nice
+Güçlü şifre	Strong password
+Güçlü şifre öner	Suggest a strong password
+Güçlü şifre üret	Make a strong password
+Haber akışı	News feed
+Haber kaynakları	News sources
+Haber kaynağı ekle	Add a news source
+Haber verilecekler ve baktığın ürünlerin fiyatı	What you follow, and prices of products you looked at
+Haftaya	Next week
+Hangi sitede ne kadar kaldın, günlük sınır	How long you spend on each site, daily limits
+Hangi şifre?	Which password?
+Hatırlatacağım	I'll remind you
+Hava durumu	Weather
+Hazır	Ready
+Henüz bir şey yok	Nothing yet
+Hep masaüstü sitesini aç	Always open the desktop site
+Hepsini aç	Open all
+Hepsini kapat	Close all
+Hepsini sil	Remove all
+Her zaman güvenli bağlantı	Always use secure connections
+Her şey	Everything
+Her şey yolunda	Everything is fine
+Hesabından bir WireGuard dosyası indir, buraya ekle: düğme Rota’nın içinde olur	Download a WireGuard file from your account and add it here: the switch is then inside Rota
+Hiçbiri bilinen sızıntılarda yok	None of them is in a known leak
+Hız testi	Speed test
+Hızlı erişim	Quick access
+Hızlı erişime ekle	Add to speed dial
+Hızlı, reklamsız ve sana ait bir tarayıcı. Hesap açman gerekmez; yazdıkların, gezdiklerin ve şifrelerin bu telefonda kalır.	A fast browser without ads that belongs to you. No account needed; what you type, where you go and your passwords stay on this phone.
+IP adresine ve ülkene Cloudflare’in deneme sayfasından bakar	Looks up your IP address and country on Cloudflare's test page
+Kal	Stay
+Kaldır	Remove
+Kaldığım yerden devam et	Continue where I left off
+Kaldığın yerden devam et	Continue where you left off
+Kalsın	Keep it
+Kamera	Camera
+Kamera açılamadı	Couldn't open the camera
+Kamera ve mikrofon	Camera and microphone
+Kamera, mikrofon ve konum yanıtların	Your camera, microphone and location answers
+Kamerayı karekoda tut	Point the camera at the QR code
+Kapalı	Overcast
+Kapalı: açık Wi-Fi’da yazdıkların okunabilir	Off: on open Wi-Fi what you type can be read
+Kapalı: telefonu eline alan şifre doldurabilir	Off: whoever holds the phone can fill in passwords
+Kapat	Close
+Kapatınca bu siteyi unut	Forget this site when closed
+Kapatınca unutulan siteler	Sites forgotten when closed
+Kar sağanağı	Snow showers
+Karekod	QR code
+Karekod oku	Scan a QR code
+Karekod okumak için kamera izni gerekiyor	Scanning a QR code needs the camera permission
+Karekod okut	Scan a QR code
+Karekodda yazan	The QR code says
+Kargo ve üyelik formlarını tek dokunuşla doldurur	Fills in delivery and sign-up forms with one tap
+Karlı	Snow
+Kart	Card
+Kart açılamadı	The card couldn't be opened
+Kart ekle	Add a card
+Kart kaydedildi	Card saved
+Kart kaydedilemedi	The card couldn't be saved
+Kart kaydedilsin mi?	Save this card?
+Kart kaydetmeyi bir daha sorma	Don't ask to save cards again
+Kart kaydetmeyi sor	Ask to save cards
+Kart numarası	Card number
+Kart numarası hatalı görünüyor	The card number looks wrong
+Kart silinemedi	The card couldn't be deleted
+Kart silinsin mi?	Delete the card?
+Kart yazıldı. Arkasındaki güvenlik kodunu sen yaz: Rota onu saklamaz.	Card filled in. Type the security code from the back yourself: Rota doesn't keep it.
+Kartlar	Cards
+Kartlar açılamıyor	The cards can't be opened
+Kartlar bu telefonun kilidiyle saklanır	Cards are kept behind this phone's lock
+Kartlar geri yüklenemedi	The cards couldn't be restored
+Kartlar ve bilgilerim	Cards and my details
+Kartları sil	Delete the cards
+Kartlarını aç	Open your cards
+Kartsız al	Back up without cards
+Kartı doldur: •• %s	Fill in card: •• %s
+Kartı düzenle	Edit the card
+Kartı göster	Show the card
+Kartı kaydet	Save the card
+Kartı sil	Delete the card
+Kartım	My card
+Kartın arkasındaki güvenlik kodunu buraya yazma: Rota onu bilerek saklamaz.	Don't write the security code from the back here: Rota doesn't keep it on purpose.
+Kartın üzerindeki ad	Name on the card
+Kartını bir kez ekle, ödeme sayfasında tek dokunuşla doldur	Add your card once, fill it in with one tap when you pay
+Kasa açılamıyor	The vault can't be opened
+Kaydedildi: %s	Saved: %s
+Kaydedilecek açık sayfa yok	No open pages to save
+Kaydedilemedi	Couldn't be saved
+Kaydet	Save
+Kaydırınca çubuğu gizle	Hide the bar while scrolling
+Kayıtlı oturumlar	Saved sessions
+Kayıtlı sunucular açılamıyor	The saved servers can't be opened
+Kayıtlı şifre güncellensin mi?	Update the saved password?
+Kayıtlı şifreler	Saved passwords
+Kayıtlı şifrelerde ara	Search saved passwords
+Kayıtlı şifrelerin; telefonun kilidiyle açılır	Your saved passwords; opened with the phone's lock
+Kendi rengin	Your own color
+Kendi resmin	Your own picture
+Kod 8 harf ve rakamdan oluşur.	The code has 8 letters and digits.
+Konum	Location
+Kopyala	Copy
+Kopyalamak için dokun	Tap to copy
+Kopyalandı	Copied
+Koruma ayarlardan kapatılmış	Protection is off in settings
+Koruma açık	Protection on
+Koruma kapalı	Protection off
+Koruma çocuk modunda kapatılamaz.	Protection can't be turned off in child mode.
+Koruma: %s engellendi	Protection: %s blocked
+Korumalar	Protections
+Korumaların hazır	Your protection is ready
+Korumalı video	Protected video
+Koyu	Dark
+Koyu ya da açık	Dark or light
+Kullan	Use
+Kullanıcı adı	User name
+Kullanıcı adı ya da e-posta	Username or email
+Kullanıcı adını kopyala	Copy username
+Kurtarılan yazılar silinsin mi?	Delete the rescued texts?
+Kutuya yaz	Put in the box
+Küçük	Small
+Küçük bir liste; yalnız bu telefonda durur	A small list; it stays on this phone
+Küçük pencere, kaldığın yer, sponsor atlama	Small window, where you stopped, sponsor skipping
+Kısa ad (örn. Maaş kartı)	Short name (e.g. Salary card)
+Kısa bir çalışma turu	A short round of work
+Kısa yollar	Shortcuts
+Listeden sil	Remove from list
+Listeden çıkar	Take off the list
+Listeler güncellendi	Lists updated
+Listeler henüz indirilmedi	Lists not downloaded yet
+Listeler indirilemedi	Couldn't download the lists
+Masaüstü sitesi	Desktop site
+Menü	Menu
+Menü → Araçlar → Sonra oku ile sayfaları buraya ekle. Yazısı telefona kaydedilir, internetsiz de okunur.	Add pages here with Menu → Tools → Read later. The text is saved on the phone and can be read offline.
+Menüdeki yıldıza dokunarak sayfaları buraya ekle	Tap the star in the menu to add pages here
+Metin kopyalandı: Gemini hazır olunca kutuya yapıştır	Text copied: paste it when Gemini is ready
+Mikrofon	Microphone
+Nasıl çalışsın	How it works
+Ne yapacaksın?	What do you need to do?
+Ne zaman hatırlatayım?	When shall I remind you?
+Neler görünsün	What to show
+Neyi korusun	What to protect
+Normal	Normal
+Not	Note
+Not al	Take note
+Not silindi	Note deleted
+Notlar	Notes
+Notlara eklendi	Added to notes
+Notu sil	Delete note
+Notun	Your note
+Numara bu telefonun güvenlik çipiyle kilitlenir; yalnız parmak izin, yüzün ya da PIN’inle açılır. Arkasındaki güvenlik kodu kaydedilmez.	The number is locked by this phone's security chip; only your fingerprint, face or PIN opens it. The security code on the back isn't saved.
+Numara telefonun güvenlik çipiyle kilitlenir; her kullanımda parmak izi, yüz ya da PIN istenir. Arkasındaki güvenlik kodunu Rota ne sorar ne saklar.	The number is locked by the phone's security chip; every use needs your fingerprint, face or PIN. Rota neither asks for nor keeps the security code on the back.
+Numarayı kopyala	Copy the number
+O zamana kadar Rota’dan dışarı hiçbir şey çıkmaz	Until then nothing leaves Rota
+Odak modu	Focus mode
+Odak modu %s dakika açık	Focus mode is on for %s minutes
+Odak modu açık	Focus mode is on
+Odak modu açıkken liste değişmez	The list can't change while focus mode is on
+Odak modu bitsin mi?	End focus mode?
+Okuma listesi	Reading list
+Okuma listesine eklendi	Added to the reading list
+Okuma modu	Reader view
+Okunanlar	Read
+Okundu yap	Mark as read
+Okunmadı yap	Mark as unread
+Okyanus	Ocean
+Orman	Forest
+Otomatik	Auto
+Oturum kaydedildi	Session saved
+Oturumu sil	Delete session
+PDF / Yazdır	PDF / Print
+PDF yap / yazdır	Make PDF / print
+PIN yanlış	Wrong PIN
+PIN yeniden sorulur	The PIN is asked again
+PIN’i yeniden yaz	Type the PIN again
+Panodan yapıştır	Paste from the clipboard
+Parlaklık	Brightness
+Parmak izi koruması	Fingerprint protection
+Parmak izi, yüz ya da PIN	Fingerprint, face or PIN
+Parola yanlış ya da dosya bozuk	Wrong password or damaged file
+Parolayı yeniden yaz	Type the password again
+Parçalı bulutlu	Partly cloudy
+Paylaş	Share
+Play Store açılamadı	Couldn't open the Play Store
+Posta kodu	Postcode
+Proton VPN’in ücretsiz hesabı	Proton VPN's free account
+Reklam penceresi engellendi	Ad window blocked
+Reklam ve izleyici engelleme	Block ads and trackers
+Reklam ve izleyici koruması	Ad and tracker protection
+Reklam ve izleyiciler engelleniyor, siteler güvenli bağlantıyla açılıyor. Şifre ve kartların parmak izinle kilitlenir.	Ads and trackers are blocked, sites open over a secure connection. Your passwords and cards are locked with your fingerprint.
+Rengini seç	Pick your colour
+Renk	Colour
+Resimler ve dosyalar; hepsi silinir	Pictures and files; all of it is deleted
+Resmi Google’da ara	Search image on Google
+Resmi indir	Download image
+Resmi yeni sekmede aç	Open image in new tab
+Rota %s: neler yeni	Rota %s: what's new
+Rota ara sıra bakar, yeni bir şey varsa bildirir	Rota looks now and then and tells you what is new
+Rota açılınca bağlan	Connect when Rota starts
+Rota hakkında	About Rota
+Rota her açıldığında geçmiş, çerez ve sekmeler temizlenir	History, cookies and tabs are cleared each time Rota starts
+Rota kart numarasını yalnız https sayfasında, sen dokunup kilidi açınca yazar ve hangi siteye yazacağını önceden gösterir.	Rota fills in a card number only on https pages, after you tap and unlock, and first shows which site it goes to.
+Rota varsayılan tarayıcın	Rota is your default browser
+Rota özgür bir yazılımdır (GPL-3.0). Sayfaları telefonundaki Android System WebView (Chromium) çizer; güvenlik güncellemeleri Play Store’dan gelir.	Rota is free software (GPL-3.0). Pages are drawn by your phone's Android System WebView (Chromium); its security updates come from the Play Store.
+Rota şimdiye kadar %s reklam ve izleyiciyi engelledi	Rota has blocked %s ads and trackers so far
+Rota’nın bütün sayfaları bu sunucudan geçer; indirdiğin dosyalar geçmez. Tanımadığın ücretsiz listelerden alma: sahibi trafiğini izleyebilir. Kapatmak için kutuyu boşalt.	All of Rota's pages go through this server; files you download don't. Don't take one from unknown free lists: its owner can watch your traffic. Empty the box to switch it off.
+Rota’nın kendi VPN’i: sunucunu ekle, tek dokunuşla bağlan	Rota's own VPN: add your server, connect with one tap
+Rota’nınkini aç	Switch on Rota's
+Rota’ya hoş geldin	Welcome to Rota
+Saat ve tarih	Clock and date
+Saatte bir	Every hour
+Sade	Plain
+Sayfa açılamadı	Couldn't open the page
+Sayfa değişince	When changed
+Sayfa değişince haber ver	Tell me when the page changes
+Sayfa değişince haber veririm	I'll tell you when the page changes
+Sayfa değişti	Page changed
+Sayfa motoru (WebView)	Page engine (WebView)
+Sayfa okunamadı	Couldn't read the page
+Sayfa çöktü	The page crashed
+Sayfada bul	Find in page
+Sayfadaki rahatsız eden bir kutuya dokun, bir daha görünmesin	Tap an annoying box on the page and it won't show again
+Sayfadan çıkılsın mı?	Leave the page?
+Sayfalar	Pages
+Sayfalardaki yazı boyu	Text size on pages
+Sayfanın tamamı tek resim olur	The whole page as one picture
+Sayfanın yazısı Google’a gider. Banka ya da özel yazışma gibi sayfalarda kullanma. Bu soru bir kez sorulur.	The page's text goes to Google. Don't use it on banking or private pages. This is asked once.
+Sayfayı aç	Open the page
+Sayfayı özetle	Summarise the page
+Sağanak	Showers
+Sekme grubu	Tab group
+Sekme kapanır, seçtiğin saatte geri gelir	The tab closes and comes back when you choose
+Sekme kapatıldı	Tab closed
+Sekme seçenekleri	Tab options
+Sekme şimdi kapanır; zamanı gelince bildirim çıkar, dokununca geri açılır.	The tab closes now; a notification comes when it's time, a tap opens it again.
+Sekmeler	Tabs
+Sekmeler açık kalır	The tabs stay open
+Sekmelerde ara	Search tabs
+Sekmeleri kaydet	Save tabs
+Sekmeyi kapat	Close tab
+Sekmeyi kapat, istediğin saatte geri gelsin	Close a tab and have it back when you want it
+Sepya	Sepia
+Sesle ara	Voice search
+Sesli oku	Read aloud
+Sevdiğin sitelerin yeni yazıları tek listede	What's new on your favourite sites, in one list
+Seçenekler	Options
+Seçtiğin zaman aralığı	The time range you picked
+Sil	Delete
+Silindi	Deleted
+Sisli	Foggy
+Sistem rengi	System color
+Site (örn. instagram.com)	Site (e.g. instagram.com)
+Site adı sorgularını şifrele (Özel DNS)	Encrypt site name lookups (Private DNS)
+Site bulunamadı	Site not found
+Site ekle	Add a site
+Site izinleri sıfırlandı	Site permissions reset
+Site izinlerini sıfırla	Reset site permissions
+Site seni döndürüp duruyor	The site keeps redirecting you
+Site süreleri	Time on sites
+Site ve koruma	Site and protection
+Site verileri silindi	Site data deleted
+Site çok geç yanıt veriyor	The site is taking too long
+Siteler beni nereden görüyor?	Where do sites see me?
+Siteler modem ve yazıcı gibi cihazlarına ulaşamaz	Sites can't reach your router, printer and the like
+Siteler modemine ulaşamaz	Sites can't reach your router
+Siteler önce https ile açılır	Sites open over https first
+Sitelerde yazdığın uzun yazılar bir hafta burada durur; sekme kapansa da kaybolmaz. Şifre ve kart kutuları hiç alınmaz.	Longer texts you type on sites stay here for a week, even if the tab is closed. Password and card boxes are never taken.
+Sitelerde yazdığın uzun yazılar bir hafta saklanır	Longer texts you type on sites are kept for a week
+Sitelerde yazdığın uzun yazıları bir hafta şifreli saklar	Keeps longer texts you type on sites for a week, encrypted
+Siteleri önce https ile açar	Opens sites over https first
+Sitelerin telefonunu tanımak için ölçtüğü değerleri değiştirir	Changes the values sites measure to recognise your phone
+Sitenin RSS adresi	The site's RSS address
+Sitenin https’i yoksa açmadan önce uyarır	Warns before opening a site without https
+Siteye bağlanılamadı	Couldn't connect to the site
+Siteyi aç	Open site
+Son 1 saat	Last hour
+Son 24 saat	Last 24 h
+Son 7 gün	Last 7 days
+Son bakış: %s	Last look: %s
+Son güncelleme: %s	Last update: %s
+Son kapatılan sekmeyi aç	Reopen last closed tab
+Son kapatılanlar	Recently closed
+Son kullanma (AA/YY)	Expiry (MM/YY)
+Son sekmesi kapanınca çerezleri silinir, çıkış yaparsın	Its cookies are deleted with its last tab, and you are signed out
+Sonra Ayarlar → Görünüm’den değiştirebilirsin.	You can change it later in Settings → Appearance.
+Sonra hatırlat	Remind me later
+Sonra oku	Read later
+Sonraki	Next
+Sonraya bıraktıkların	Saved for later
+Sonuç yok	No results
+Soyad	Last name
+SponsorBlock topluluğunun işaretlediği yerleri geçer. Servise videonun adı değil, 4 harflik bir parçası gider	Skips the parts marked by the SponsorBlock community. The service gets a 4-letter piece, not the video's name
+Sunucu	Server
+Sunucu bilgisi okunamadı	The server's details couldn't be read
+Sunucu ekle	Add a server
+Sunucu kaydedilemedi	The server couldn't be saved
+Sunucu silinsin mi?	Delete the server?
+Sunucu yanıt vermiyor	The server doesn't answer
+Sunucu: %s	Server: %s
+Sunucunun adresi bulunamadı	The server's address wasn't found
+Sunucuyu ekle	Add the server
+Süreler silinsin mi?	Clear the times?
+Süreleri sil	Clear times
+Süreleri tut	Keep times
+Sürüm ve lisans	Version and license
+Sık ziyaret ettiklerin	Most visited
+Sınır yok	No limit
+Takibi bırak	Stop following
+Takip eklerini temizle	Remove tracking from links
+Takip ettiklerim	Following
+Takip ettiklerin kalır.	What you follow stays.
+Tam ekran video izlerken ana ekrana dönünce	When you go home during a full-screen video
+Tam sayfa ekran görüntüsü	Full-page screenshot
+Tam siyah	Pure black
+Tamam	OK
+Tanıtım	Promotion
+Tehlikeli site	Dangerous site
+Tek elle kullanmak kolay olur	Easier to use with one hand
+Telefon	Phone
+Telefon VPN izni vermedi	The phone didn't allow the VPN
+Telefon VPN’i göstermiyor: kapatıp yeniden aç	The phone doesn't show the VPN: switch it off and on again
+Telefona uy	Same as phone
+Telefonda aynı anda tek VPN çalışır. Rota’nınkini açarsan öbürü kapanır.	Only one VPN runs on a phone at a time. If you switch on Rota's, the other goes off.
+Telefonun ayarlarından Ağ ve internet bölümüne gir	Go to Network and internet in the phone's settings
+Telefonun ayarlarından güvenlik bölümüne gir	Open Security in your phone's settings
+Telefonun ayarlarından varsayılan uygulamalara gir	Open default apps in your phone's settings
+Telefonun ayarı: Ağ ve internet → Özel DNS. “dns.google” ya da “one.one.one.one” yazabilirsin	The phone's setting: Network and internet → Private DNS. You can enter “dns.google” or “one.one.one.one”
+Telefonun ekran kilidi	Your phone's screen lock
+Telefonun ya da bilgisayardaki Rota’nın .rota dosyası	A .rota file from the phone or from Rota on your computer
+Telefonunda bu dil için ses yok	Your phone has no voice for this language
+Telefonundaki başka bir VPN uygulaması açık (örneğin Cloudflare 1.1.1.1)	Another VPN app on your phone is on (for example Cloudflare 1.1.1.1)
+Telefonunun WebView sürümü desteklemiyor	Your phone's WebView version doesn't support it
+Tema	Theme
+Tema, renk, yazı boyu, adres çubuğu	Theme, color, text size, address bar
+Temaya uy	Match the theme
+Temizle	Clear
+Temizlik	Cleaning
+Tepki	Response
+Tepki süresi ölçülüyor…	Measuring response time…
+Tümü	All
+Uzun süre bakmadığın sekmeler uyur, dokununca geri gelir	Tabs you haven't looked at for long sleep and come back when tapped
+Uzun süredir güncellenmemiş: Play Store’dan güncelle	Not updated for a long time: update it in the Play Store
+Uzun videoyu yeniden açınca sorar; yalnız bu telefonda durur	Asks when you open a long video again; stays on this phone
+VPN açık	VPN on
+VPN bağlanıyor	VPN connecting
+VPN kapalı	VPN off
+VPN kesilirse interneti durdur	Stop the internet if the VPN drops
+VPN kurulamadı	The VPN couldn't be set up
+VPN sağlayıcının ya da kendi sunucunun verdiği WireGuard dosyası (.conf). İçindeki anahtar telefonda şifreli saklanır.	The WireGuard file (.conf) from your VPN provider or your own server. The key inside is kept encrypted on the phone.
+VPN ve bağlantı	VPN and connection
+VPN, sitelerin ve internet sağlayıcının gerçek adresini görmesini önler. Trafiğini bu kez VPN sunucusunun sahibi taşır: yalnız güvendiğin bir sunucuyu ekle. VPN seni hesabınla girdiğin sitelere karşı gizlemez.	A VPN keeps sites from seeing your real address and your internet provider from seeing where you go. Your traffic is then carried by the owner of the VPN server: only add one you trust. A VPN doesn't hide you from sites you sign in to.
+VPN’i aç	Switch the VPN on
+VPN’i kapat	Switch the VPN off
+VPN’i kur	Set up the VPN
+Varsayılan tarayıcı	Default browser
+Varsayılan tarayıcı, açılış, bellek, dil	Default browser, startup, memory, language
+Varsayılan tarayıcım olsun	Make it my default browser
+Vazgeç	Cancel
+Vekil sunucu (proxy)	Proxy server
+Vergi / TC kimlik no	Tax / ID number
+Video hızı	Video speed
+Video hızı değişti	Video speed changed
+Video küçük pencerede sürsün	Keep video in a small window
+Videoda kaldığın yeri hatırla	Remember where you stopped in videos
+Vikipedi	Wikipedia
+Vurgula	Highlight
+Vurgulandı	Highlighted
+WireGuard dosyası ya da karekodu	WireGuard file or QR code
+Yaklaşık 40 MB harcar	Uses about 40 MB
+Yalnız Rota	Only Rota
+Yalnız bir iç ağa ulaşmak için; internetin geri kalanı korunmaz.	Only for reaching an inner network; the rest of the internet isn't protected.
+Yalnız bu sefer	Only this time
+Yalnız bu telefonda sayılır; gizli sekmeler sayılmaz	Counted only on this phone; private tabs aren't counted
+Yalnız bu telefonda, şifreli durur. İstemediğini boş bırak.	Kept only on this phone, encrypted. Leave out what you like.
+Yalnız yazdığın şehrin adı hava durumu servisine (Open-Meteo) gider; konumun okunmaz. Kapatmak için kutuyu boşalt.	Only the city name you type goes to the weather service (Open-Meteo); your location isn't read. Empty the box to turn it off.
+Yapılacak ekle	Add a to-do
+Yapılacaklar	To-do
+Yapıştır ve git	Paste and go
+Yarın sabah	Tomorrow morning
+Yarın yine görüşürüz.	See you tomorrow.
+Yavaşlat ya da hızlandır	Slower or faster
+Yazdıkların kaydedilmemiş olabilir.	What you typed may not be saved.
+Yazdıkların öneri için arama motoruna gider	What you type goes to the search engine for suggestions
+Yazdığın uzun yazılar sekme kapansa da kaybolmaz	Longer texts you type survive a closed tab
+Yazı ayarları	Text settings
+Yazı kurtarma	Text rescue
+Yazını geri getir	Bring back your text
+Yazısı kaydedilir, internetsiz de açılır	The text is saved and opens offline too
+Yağmurlu	Rain
+Yedek almak için kilidi aç	Unlock to make a backup
+Yedek alınamadı	Couldn't make the backup
+Yedek açılıyor…	Opening the backup…
+Yedek kartların olmadan alınsın mı?	Make the backup without your cards?
+Yedek kaydedildi	Backup saved
+Yedek parolası	Backup password
+Yedek parolası (en az 8 karakter)	Backup password (at least 8 characters)
+Yedekleme ve eşitleme	Backup and sync
+Yedekteki kartları ekle	Add the cards in the backup
+Yedektekiler şimdikilere eklenir; bu telefondaki hiçbir şey silinmez.	What is in the backup is added to what you have; nothing on this phone is deleted.
+Yedeği geri yükle	Restore a backup
+Yedeği geri yüklemek için kilidi aç	Unlock to restore a backup
+Yedeği kaydet	Save backup
+Yeni bir şey var	There is something new
+Yeni gizli sekme	New private tab
+Yeni grup	New group
+Yeni not	New note
+Yeni sekme	New tab
+Yeni sekme arka planı	New tab background
+Yeni sekme aç	Open a new tab
+Yeni sekmede aç	Open in new tab
+Yeniden dene	Try again
+Yeniden eşitle	Sync again
+Yeniden ölç	Measure again
+Yenile	Reload
+Yenisini üret	Make another
+Yer imi	Bookmark
+Yer imi kaldırıldı	Bookmark removed
+Yer imini düzenle	Edit bookmark
+Yer imini sil	Delete bookmark
+Yer imleri	Bookmarks
+Yer imleri, geçmiş, notlar, ayarlar ve şifreler tek dosyada; kendi parolanla kilitli	Bookmarks, history, notes, settings and passwords in one file, locked with your own password
+Yer imleri, geçmiş, notlar, ayarlar ve şifreler tek dosyaya konur. Dosyayı yalnız bu parola açar; parolayı unutursan dosya bir işe yaramaz.	Bookmarks, history, notes, settings and passwords go into one file. Only this password opens it; if you forget it, the file is useless.
+Yer imleri, geçmiş, notlar, ayarlar, şifreler ve kartlar tek dosyada; kendi parolanla kilitli	Bookmarks, history, notes, settings, passwords and cards in one file, locked with your own password
+Yer imleri, geçmiş, notlar, ayarlar, şifreler, kartlar ve adresin tek dosyaya konur. Dosyayı yalnız bu parola açar; parolayı unutursan dosya bir işe yaramaz.	Bookmarks, history, notes, settings, passwords, cards and your address go into one file. Only this password opens it; if you forget it, the file is useless.
+Yer imlerine eklendi	Added to bookmarks
+Yine de aç	Open anyway
+Yine de doldur	Fill in anyway
+Yok	None
+Yok: şifre ve kart saklamak için bir kilit kur	None: set up a lock to keep passwords and cards
+YouTube’da sponsorları atla	Skip sponsors on YouTube
+Yükleme	Upload
+Yükleme ölçülüyor…	Measuring upload…
+Yüklü. Dokun, kendi uygulamasından aç; Rota da onu kullanır	Installed. Tap and switch it on in its own app; Rota uses it too
+Zararlı reklam siteleri de engellenir	Malicious ad sites are blocked too
+Zayıf ya da tekrar eden şifre yok	No weak or repeated passwords
+Zayıf şifre	Weak password
+az önce	just now
+açık	on
+en düşük %s	lowest %s
+günde en çok %s dk	at most %s min a day
+https ile açılan bir site yaz	Type a site that opens with https
+internetsiz okunur	readable offline
+kamerayı	the camera
+kamerayı ve mikrofonu	the camera and microphone
+mikrofonu	the microphone
+seçili	selected
+socks5://adres:kapı	socks5://address:port
+son dört rakamı %s	ending in %s
+süresi dolmuş	expired
+yalnız kendi ağı için	only for its own network
+yapıldı	done
+Çerez uyarılarını gizle	Hide cookie notices
+Çerezler ve kayıtlı veriler; siteden çıkış yapmış olursun	Cookies and saved data; you will be signed out
+Çerezler ve site verileri	Cookies and site data
+Çevir	Translate
+Çisenti	Drizzle
+Çocuk modu	Child mode
+Çocuk modu PIN’i	Child mode PIN
+Çocuk modu açık	Child mode is on
+Çocuk modu açıldı	Child mode is on
+Çocuk modu kapandı	Child mode is off
+Çocuk modunda gizli sekme açılmaz	No private tabs in child mode
+Çocuk modunu aç	Turn on child mode
+Çocuk modunu kapat	Turn off child mode
+Çok fazla yanlış PIN: %s dakika sonra dene	Too many wrong PINs: try again in %s minutes
+Çık	Leave
+Ödeme formunun sahibi: %s	The payment form belongs to: %s
+Ödeme kartların, adresin; her kullanımda kilit sorulur	Your payment cards and address; the lock is asked for every time
+Ödeme kartını ve adresini kilit altında sakla, tek dokunuşla doldur	Keep your payment card and address under lock, fill them in with one tap
+Ölçülemedi: internet yok ya da bağlantı bekleniyor	Couldn't measure: no internet or waiting for a connection
+Önbellek	Cache
+Önce telefonuna ekran kilidi koy	Set a screen lock on your phone first
+Önceki	Previous
+Öne al	Move forward
+Örnek: 08/29	Example: 08/29
+Örnek: socks5://127.0.0.1:1080	Example: socks5://127.0.0.1:1080
+Öteki sekmeler kapatılsın mı?	Close the other tabs?
+Öteki telefonun kamerasını buna tut.	Point the other phone's camera at this.
+Ötekileri kapat	Close the others
+Öğe gizle	Hide an element
+Ücretsiz VPN	Free VPN
+Ülke	Country
+Üçüncü taraf çerezleri	Third-party cookies
+Üçüncü taraf çerezlerini engelle	Block third-party cookies
+İki PIN aynı değil	The two PINs don't match
+İki parola aynı değil	The two passwords don't match
+İleri	Forward
+İlçe	District
+İndir	Download
+İndirdiğin dosyalar burada görünür	Files you download appear here
+İndirilemedi	Failed
+İndirilenler	Downloads
+İndirilenler klasörü	Downloads folder
+İndiriliyor: %s	Downloading: %s
+İndiriliyor…	Downloading…
+İndirme	Download
+İndirme başlatılamadı	Couldn't start the download
+İndirme ölçülüyor…	Measuring download…
+İndirmek için depolama izni gerekiyor	Downloads need the storage permission
+İnternet yok	No internet
+İnternet yok; bağlantı bekleniyor	No internet; waiting for a connection
+İnternetin ne kadar hızlı	How fast your internet is
+İnternette ara	Search the web
+İyi akşamlar	Good evening
+İyi geceler	Good night
+İyi günler	Good afternoon
+İzin ver ve hatırla	Allow and remember
+İzin veriliyor: siteler seni başka sitelerde de tanır	Allowed: sites recognise you on other sites too
+İzin verilmeden VPN açılamaz	The VPN can't be switched on without permission
+İzin verme	Don't allow
+İzleniyor. Bildirim izni kapalı: haberi yalnız Rota’da görürsün	Watching. Notifications are off: you'll see news only in Rota
+İzlenme	Tracking
+İşaret kullan	Use symbols
+Şehir	City
+Şehir (örn. Ankara)	City (e.g. Ankara)
+Şehir yazınca görünür	Shown once you type a city
+Şifre	Password
+Şifre boş olamaz	The password can't be empty
+Şifre bu telefonda, telefonun kendi anahtarıyla kilitli durur; hiçbir yere gönderilmez.	The password stays on this phone, locked with the phone's own key; it isn't sent anywhere.
+Şifre dosyası bozulmuş ya da telefonun anahtarı değişmiş. Yedeğin varsa boş bir kasa açıp yedeği geri yükleyebilirsin. Eski dosya silinmez.	The password file is damaged or the phone's key has changed. If you have a backup, start an empty vault and restore it. The old file isn't deleted.
+Şifre ekle	Add password
+Şifre kaydedildi	Password saved
+Şifre kaydedilemedi: kasa açılamıyor	Password not saved: the vault can't be opened
+Şifre kaydedilsin mi?	Save password?
+Şifre kaydetmeyi sor	Offer to save passwords
+Şifre kopyalandı; 45 saniye sonra panodan silinir	Password copied; it leaves the clipboard in 45 seconds
+Şifre silindi	Password deleted
+Şifre silinsin mi?	Delete password?
+Şifre ve kartların bununla korunuyor	It protects your passwords and cards
+Şifre yazılmadan parmak izi istenir	Your fingerprint is asked for before a password is filled in
+Şifreler	Passwords
+Şifreler ve kartlar yalnız ekran kilidi (parmak izi, PIN ya da desen) olan telefonda saklanır ve gösterilir. Yoksa telefonu eline alan herkes hepsini görebilirdi.	Passwords and cards are only kept and shown on a phone with a screen lock (fingerprint, PIN or pattern). Otherwise anyone holding the phone could see them all.
+Şifreler yalnız ekran kilidi (parmak izi, PIN ya da desen) olan telefonda gösterilir. Yoksa telefonu eline alan herkes hepsini görebilirdi.	Passwords are shown only on a phone with a screen lock (fingerprint, PIN or pattern). Otherwise anyone holding the phone could see them all.
+Şifrelerim sızdırılmış mı?	Have my passwords leaked?
+Şifrelerin de içinde olduğu, kendi parolanla kilitli dosya	A file with your passwords too, locked with your own password
+Şifrelerin ve kartların da yedeğe girer	Your passwords and cards are part of the backup
+Şifrelerini aç	Unlock your passwords
+Şifrelerini denetle	Check your passwords
+Şifreli yedek al	Make an encrypted backup
+Şifreli yedek, bilgisayardaki Rota	Encrypted backup, Rota on your computer
+Şifren gönderilmez: yalnız karışık özetinin 5 harfi sorulur (Have I Been Pwned)	Your password isn't sent: only 5 letters of its scrambled digest are (Have I Been Pwned)
+Şifreyi doldur	Fill in password
+Şifreyi düzenle	Edit password
+Şifreyi göster	Show password
+Şifreyi kopyala	Copy password
+Şimdi %s	Now %s
+Şimdi bak	Look now
+Şimdi değil	Not now
+Şimdi kilitle	Lock now
+“%s” diye bir adres yok gibi görünüyor. Yazımı kontrol et.	“%s” doesn't seem to exist. Check the spelling.
+“Beni izleme” isteği gönder	Send a “do not track” request
+“Hiç sorma” dediğin siteleri unut	Forget the “never ask” sites
+Dosyada AllowedIPs yok	The file has no AllowedIPs
+Dosyada adres (Address) yok	The file has no address (Address)
+Dosyada sunucu adresi (Endpoint) yok ya da bozuk	The server address (Endpoint) in the file is missing or damaged
+Dosyadaki PresharedKey bozuk	The PresharedKey in the file is damaged
+PIN (4-8 rakam)	PIN (4-8 digits)
+Yeni sürüm var: %s	New version available: %s
+Güvenlik düzeltmeleri de yeni sürümle gelir. İndirdiğin dosyayı açınca eskisinin üstüne kurulur; sekmelerin, şifrelerin ve kartların yerinde kalır.	Security fixes come with new versions too. Open the downloaded file and it installs over the old one; your tabs, passwords and cards stay.
+Sonra	Later
+Rota güncel	Rota is up to date
+Bakılamadı, sonra yeniden dene	Couldn't check, try again later
+Yeni sürüm var mı bak	Check for a new version
+Gizlilik politikası	Privacy policy
+Sorun bildir	Report a problem
+Kaynak kodu ve bütün sürümler	Source code and all versions
+Yeni sürümü haber ver	Tell me about new versions
+Günde bir kez GitHub’a sorar; hiçbir şeyi kendiliğinden kurmaz	Asks GitHub once a day; never installs anything by itself
+Telefonun sayfa motoru hazır değil	The phone's page engine isn't ready
+Rota sayfaları “Android System WebView” ile gösterir. Şu anda güncelleniyor olabilir: bir dakika sonra yeniden dene. Olmazsa Play Store’dan güncelle ya da telefonun ayarlarından etkinleştir.	Rota shows pages with “Android System WebView”. It may be updating right now: try again in a minute. If that doesn't help, update it in the Play Store or switch it on in the phone's settings.
+WebView’i güncelle	Update WebView
+Telefonunun sayfa motoru eski	Your phone's page engine is old
+Rota sayfaları “Android System WebView” ile gösterir; seninki %s. Bazı siteler ve özellikler çalışmayabilir, bilinen güvenlik açıkları da kapanmamış olabilir. Play Store’da güncellemesi varsa kur.	Rota shows pages with “Android System WebView”; yours is %s. Some sites and features may not work, and known security holes may still be open. If the Play Store has an update, install it.
+Rota’nın VPN’i Android 9 ve üstünde çalışır	Rota's VPN needs Android 9 or later
+Koyu temada arka plan simsiyah olur; OLED ekranda pil harcamaz	The background is pure black in the dark theme; saves battery on OLED screens
+Okuma listesine eklendi, internetsiz de okunur	Added to the reading list, readable offline too
