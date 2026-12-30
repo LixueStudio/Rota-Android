@@ -34,15 +34,16 @@ class App : Application() {
 
         /** Cookies, storage and cache of the private window ("app_webview_gizli", "webview_gizli"). */
         fun wipePrivateFiles() {
-            for (dir in listOf(it.dataDir, it.cacheDir, it.codeCacheDir))
+            for (dir in listOf(it.dataDir, it.cacheDir, it.codeCacheDir, it.noBackupFilesDir))
                 dir.listFiles { f -> f.name.endsWith("_$PRIVATE_SUFFIX", true) }?.forEach { f -> f.deleteRecursively() }
             File(it.dataDir, "shared_prefs/rota_gizli.xml").delete()
         }
 
+        fun privateRunning() = (it.getSystemService(ACTIVITY_SERVICE) as ActivityManager).runningAppProcesses?.any { p -> p.processName.endsWith(":gizli") } == true
+
         /** For a private window that the system killed before it could clean up. */
         fun cleanAfterPrivate() = io {
-            val am = it.getSystemService(ACTIVITY_SERVICE) as ActivityManager
-            if (am.runningAppProcesses?.any { p -> p.processName.endsWith(":gizli") } != true) wipePrivateFiles()
+            if (!privateRunning()) wipePrivateFiles()
         }
     }
 }

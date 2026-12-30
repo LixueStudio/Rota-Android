@@ -7,6 +7,7 @@ import java.net.HttpURLConnection
  * for the name of the newest release: only the address it is sent on to is read, nothing is downloaded or installed.
  */
 object Update {
+    const val HOME = "https://lixuestudio.netlify.app/"
     const val SITE = "https://lixuestudio.netlify.app/projeler/rota/"
     const val PRIVACY = SITE + "gizlilik.html"
     const val HELP = "https://lixuestudio.netlify.app/destek.html"

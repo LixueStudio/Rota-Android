@@ -62,6 +62,7 @@ fun main(a: Array<String>) {
     eq("too long", Qr.make(ByteArray(900)), null)
 
     // ---- cards (only numbers the card companies publish for tests)
+    eq("wait", listOf(Waits.left(60000, 5000, true, 5000), Waits.left(60000, 5000, true, 35000), Waits.left(60000, 5000, true, 70000), Waits.left(0, 0, false, 9), Waits.left(60000, 900000, false, 10000), Waits.left(60000, 900000, false, 61000)), listOf(60000L, 30000L, 0L, 0L, 50000L, 0L))
     eq("cards valid", listOf("4242 4242 4242 4242", "5555555555554444", "378282246310005", "9792030394440796").map { CardRules.valid(it) }, List(4) { true })
     eq("cards invalid", listOf("4242424242424241", "0000000000000000", "1234", "", "42424242424242424242424242").map { CardRules.valid(it) }, List(5) { false })
     eq("brands", listOf("4242", "5555555555554444", "378282246310005", "9792030394440796", "2221000000000009", "6011000990139424").map { CardRules.brand(it) }, listOf("VISA", "mastercard", "AMEX", "troy", "mastercard", "Discover"))

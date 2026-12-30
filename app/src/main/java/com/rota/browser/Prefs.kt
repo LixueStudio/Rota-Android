@@ -88,6 +88,7 @@ object Prefs {
     var kid by BoolPref("kid", false)
     var kidPin by StringPref("kidPin", "")
     var kidMinutes by IntPref("kidMinutes", 120)
+    var intro by BoolPref("intro", true) // the studio's name at the start
     var defaultAsked by BoolPref("defaultAsked", false)
     var syncKey by StringPref("syncKey", "")
     var deviceId by StringPref("deviceId", "")

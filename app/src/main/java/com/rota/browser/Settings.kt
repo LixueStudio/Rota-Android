@@ -281,6 +281,8 @@ class SettingsScreen(act: BrowserActivity, val page: String = "") : FormScreen(a
         sw("bell", "Fiyat geçmişi tut", "Baktığın ürünlerin fiyatını yazar; yalnız bu telefonda durur", Prefs.priceTracker) { Prefs.priceTracker = it }
         sw("layers", "Bellek tasarrufu", "Uzun süre bakmadığın sekmeler uyur, dokununca geri gelir", Prefs.memorySaver) { Prefs.memorySaver = it }
         sw("bell", "Yeni sürümü haber ver", "Günde bir kez GitHub’a sorar; hiçbir şeyi kendiliğinden kurmaz", Prefs.updateCheck) { Prefs.updateCheck = it }
+        sw("sparkle", "LixueStudio açılış ekranı", "Rota’yı simgesinden açınca kısaca görünür; dokununca geçer", Prefs.intro) { Prefs.intro = it }
+        if (SearchWidget.possible(act)) go("search", "Ana ekrana arama çubuğu koy", t("Yazarak ya da sesle ara, gizli sekme aç")) { SearchWidget.add(act) }
         pick("translate", "Dil", listOf("auto" to "Telefona uy", "tr" to "Türkçe", "en" to "English"), Prefs.language) { Prefs.language = it; Tr.init(act); repaint() }
     }
 
@@ -296,7 +298,16 @@ class SettingsScreen(act: BrowserActivity, val page: String = "") : FormScreen(a
     }
 
     private fun about() = Sheet(act, "Rota " + act.version) {
-        note(t("Android sürümü") + " · Lixue")
+        body.addView(row(act) {
+            setPadding(dp(18), dp(4), dp(18), dp(10))
+            addView(android.widget.ImageView(act).apply { setImageResource(R.drawable.lixue_mark); importantForAccessibility = View.IMPORTANT_FOR_ACCESSIBILITY_NO }, lp(dp(46), dp(46), r = dp(14)))
+            addView(column(act) {
+                addView(act.label("LixueStudio", 18, Theme.text, true))
+                addView(act.label(t("Android sürümü") + " · " + Update.HOME.removePrefix("https://").trimEnd('/'), 13.5, Theme.muted))
+            }, lp(0, WRAP, 1f))
+            background = act.pressable(0, 16)
+            setOnClickListener { act.closeLayers(); act.newTab(Update.HOME, true) }
+        }, lp(MATCH, WRAP))
         item("sparkle", t("Bu sürümde neler yeni")) { whatsNew(act) }
         item("reload", t("Yeni sürüm var mı bak")) { Update.ask(act) }
         item("shield", t("Gizlilik politikası")) { act.closeLayers(); act.newTab(Update.PRIVACY, true) }

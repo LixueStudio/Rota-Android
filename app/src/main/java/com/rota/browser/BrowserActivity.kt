@@ -87,6 +87,7 @@ open class BrowserActivity : Activity() {
     private var keyboard = false
     private var barHidden = false
     private var lastTheme = ""
+    private var intro: Intro? = null
 
     // ---------------------------------------------------------------- life cycle
     @SuppressLint("InlinedApi")
@@ -100,7 +101,13 @@ open class BrowserActivity : Activity() {
         if (BuildConfig.DEBUG) WebView.setWebContentsDebuggingEnabled(true)
         if (Prefs.clearOnExit && !isPrivate) clearData(history = true, cookies = true, cache = true)
         if (!isPrivate) Prefs.sites("forgetSites").forEach { h -> for (x in listOf(h, "www.$h", "m.$h")) wipeSite("https://$x/") }
+        if (state == null && !isPrivate && intent?.action == Intent.ACTION_MAIN && Intro.due()) intro = Intro(this)
         buildUi()
+        intro?.let { root.addView(it, flp(MATCH, MATCH)) }
+        // Android would fade its start picture out first: the mark would go dark for a moment before the film goes on with it.
+        if (Build.VERSION.SDK_INT >= 31 && !isPrivate) splashScreen.setOnExitAnimationListener { v ->
+            if (intro != null) { v.remove(); layout() } else v.animate().alpha(0f).setDuration(160).withEndAction { v.remove(); layout() }.start()
+        }
         if (Build.VERSION.SDK_INT >= 33) onBackInvokedDispatcher.registerOnBackInvokedCallback(OnBackInvokedDispatcher.PRIORITY_DEFAULT) { back() }
 
         if (!isPrivate && Prefs.startup == "restore" && !Prefs.clearOnExit) session.restore()
@@ -117,6 +124,14 @@ open class BrowserActivity : Activity() {
         Shields.onUpdated = { if (stack.lastOrNull() is SettingsScreen) (stack.last() as SettingsScreen).refresh() }
     }
 
+    /** Runs [f] when the studio's name has left the screen, or at once. */
+    fun afterIntro(f: () -> Unit) = intro?.then(f) ?: f()
+
+    fun introOver(i: Intro) {
+        if (intro === i) intro = null
+        layout()
+    }
+
     fun homeChips() { if (current?.home == true) home.routes() }
 
     /** Nothing open over the home page. */
@@ -130,7 +145,7 @@ open class BrowserActivity : Activity() {
         Prefs.welcomed = true
         if (Prefs.seenVersion == version) return
         Prefs.seenVersion = version
-        ui(900) { if (!isDestroyed && stack.isEmpty() && current?.home == true) whatsNew(this) }
+        afterIntro { ui(900) { if (!isDestroyed && stack.isEmpty() && current?.home == true) whatsNew(this) } }
     }
 
     override fun onNewIntent(i: Intent) {
@@ -141,6 +156,7 @@ open class BrowserActivity : Activity() {
 
     private fun handle(i: Intent?, fresh: Boolean): Boolean {
         i ?: return false
+        if (i.action != Intent.ACTION_MAIN) intro?.end(now = true)
         // Coming back from the recents list repeats the old intent: ignore it.
         if (fresh && i.flags and Intent.FLAG_ACTIVITY_LAUNCHED_FROM_HISTORY != 0) return false
         val text = when (i.action) {
@@ -152,6 +168,18 @@ open class BrowserActivity : Activity() {
                 closeLayers()
                 newTab(null, true)
                 ui(150) { omnibox() }
+                return true
+            }
+            SPEAK, OPEN_PRIVATE -> {
+                closeLayers()
+                if (tabs.isEmpty()) newTab(null, true)
+                val speak = i.action == SPEAK
+                ui(150) {
+                    if (isDestroyed) return@ui
+                    if (!speak) openPrivate()
+                    else if (Voice.available(this)) Voice.ask(this) { newTab(null, true); go(it) }
+                    else { newTab(null, true); omnibox() }
+                }
                 return true
             }
             SHOW_VPN -> {
@@ -187,6 +215,7 @@ open class BrowserActivity : Activity() {
 
     override fun onStop() {
         super.onStop()
+        intro?.end(now = true)
         current?.web?.onPause()
         CookieManager.getInstance().flush()
         usage.stop()
@@ -294,6 +323,7 @@ open class BrowserActivity : Activity() {
     /** New colours or a turned phone: draw the frame again, the pages stay as they are. */
     fun rebuild() {
         if (videoCb != null) return
+        intro?.end(now = true)
         val webs = tabs.mapNotNull { it.web }
         webs.forEach { detach(it) }
         find = null
@@ -359,6 +389,7 @@ open class BrowserActivity : Activity() {
         snackBox.requestLayout()
         (pullView.layoutParams as FrameLayout.LayoutParams).topMargin = top - dp(50)
         find?.place(top, low)
+        if (intro != null) return systemIcons(false, false)
         val lightIcons = Theme.dark || (isHome && stack.none { it is Screen || it is TabsLayer || it is OmniLayer })
         systemIcons(!lightIcons, !Theme.dark && (!lightIcons || stack.lastOrNull() is Sheet))
     }
@@ -427,6 +458,7 @@ open class BrowserActivity : Activity() {
     fun closeLayers() = stack.toList().reversed().forEach { it.close() }
 
     fun back() {
+        intro?.let { return it.end() }
         if (videoCb != null) return leaveVideo()
         stack.lastOrNull()?.let { return it.back() }
         find?.let { return it.close() }
@@ -699,6 +731,7 @@ open class BrowserActivity : Activity() {
             if (url != null) data = Uri.parse(url)
             addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
         })
+        SweepJob.plan(this)
     }
 
     fun reload() {
@@ -1145,6 +1178,8 @@ open class BrowserActivity : Activity() {
 
     companion object {
         const val SHOW_VPN = "com.rota.browser.SHOW_VPN"
+        const val SPEAK = "com.rota.browser.SPEAK"
+        const val OPEN_PRIVATE = "com.rota.browser.OPEN_PRIVATE"
         const val NEW_TAB = "com.rota.browser.NEW_TAB"
         const val NEW_PRIVATE = "com.rota.browser.NEW_PRIVATE"
     }

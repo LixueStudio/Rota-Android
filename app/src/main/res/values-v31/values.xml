@@ -1,0 +1,7 @@
+<resources>
+    <style name="Rota.Start">
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:windowSplashScreenBackground">@android:color/black</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/start_mark</item>
+    </style>
+</resources>

@@ -1,0 +1,7 @@
+<!-- 288 dp is what Android 12+ gives a start picture without a plate; the mark in it is 96 dp like in Intro.kt -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="288dp" android:height="288dp" android:viewportWidth="192" android:viewportHeight="192">
+    <group android:translateX="64" android:translateY="64">
+        <path android:pathData="M14,0h36a14,14 0 0 1 14,14v36a14,14 0 0 1 -14,14h-36a14,14 0 0 1 -14,-14v-36a14,14 0 0 1 14,-14z" android:fillColor="#ffb82e"/>
+        <path android:pathData="M23,13v30h20" android:strokeColor="#0a0a0a" android:strokeWidth="8" android:strokeLineCap="square"/>
+    </group>
+</vector>

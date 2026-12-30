@@ -84,11 +84,9 @@ class HomeView(private val act: BrowserActivity) : ScrollView(act) {
         if (greeted) return
         // Once per start: everything rises into place, one after the other.
         greeted = true
-        for (i in 0 until box.childCount) box.getChildAt(i).apply {
-            alpha = 0f
-            translationY = dp(22).toFloat()
-            animate().alpha(1f).translationY(0f).setStartDelay(i * 35L).setDuration(380).setInterpolator(EASE).start()
-        }
+        val all = (0 until box.childCount).map { box.getChildAt(it) }
+        all.forEach { it.alpha = 0f; it.translationY = dp(22).toFloat() }
+        act.afterIntro { all.forEachIndexed { i, v -> v.animate().alpha(1f).translationY(0f).setStartDelay(i * 35L).setDuration(380).setInterpolator(EASE).start() } }
     }
 
     private fun chip(icon: String, text: String, light: Int, says: String = text, f: () -> Unit) = chips.addView(row(act) {

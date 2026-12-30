@@ -1,0 +1,9 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@android:id/background" android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:id="@+id/search" android:layout_width="match_parent" android:layout_height="56dp" android:layout_gravity="center" android:gravity="center_vertical"
+        android:orientation="horizontal" android:background="@drawable/widget_bg" android:paddingStart="10dp" android:paddingEnd="6dp" android:contentDescription="@string/widget_search">
+        <ImageView android:layout_width="36dp" android:layout_height="36dp" android:src="@mipmap/ic_launcher_round" android:importantForAccessibility="no"/>
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="12dp" android:text="@string/widget_search" android:textColor="#d9ffffff" android:textSize="16sp" android:maxLines="1" android:ellipsize="end"/>
+        <ImageView android:id="@+id/speak" android:layout_width="44dp" android:layout_height="48dp" android:padding="12dp" android:src="@drawable/ic_mic" android:tint="#ffffff" android:scaleType="fitCenter" android:contentDescription="@string/widget_speak"/>
+        <ImageView android:id="@+id/hidden" android:layout_width="44dp" android:layout_height="48dp" android:padding="11dp" android:src="@drawable/ic_incognito" android:tint="#ffffff" android:scaleType="fitCenter" android:contentDescription="@string/sc_private"/>
+    </LinearLayout>
+</FrameLayout>

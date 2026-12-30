@@ -47,8 +47,8 @@ object Kid {
     /** Runs [then] at once when child mode is off, otherwise after the PIN. Wrong PINs make the wait longer. */
     fun ask(act: BrowserActivity, no: () -> Unit = {}, then: () -> Unit) {
         if (!on || SystemClock.elapsedRealtime() < unlockedUntil) return then()
-        val wait = Prefs.number("n:kidWait") - System.currentTimeMillis()
-        if (wait in 1..3600000) { no(); return act.toast(t("Çok fazla yanlış PIN: %s dakika sonra dene", wait / 60000 + 1)) }
+        val wait = waiting()
+        if (wait > 0) { no(); return act.toast(t("Çok fazla yanlış PIN: %s dakika sonra dene", wait / 60000 + 1)) }
         val box = pinBox(act)
         var done = false
         Sheet(act, t("Çocuk modu PIN’i"), onDismiss = { if (!done) no() }) {
@@ -67,7 +67,7 @@ object Kid {
                         } else {
                             val n = Prefs.number("n:kidWrong") + 1
                             Prefs.setNumber("n:kidWrong", n)
-                            if (n >= 5) Prefs.setNumber("n:kidWait", System.currentTimeMillis() + minOf(60L, 1L shl (n - 5).toInt().coerceAtMost(6)) * 60000)
+                            if (n >= 5) hold(minOf(60L, 1L shl (n - 5).toInt().coerceAtMost(6)) * 60000)
                             act.toast(t("PIN yanlış"))
                             no()
                         }
@@ -77,6 +77,17 @@ object Kid {
         }.show()
         box.showKeyboard()
     }
+
+    // Counted with the time since the phone was switched on: changing the clock doesn't shorten it, a restart begins it anew.
+    private val boot get() = android.provider.Settings.Global.getInt(App.it.contentResolver, android.provider.Settings.Global.BOOT_COUNT, 0).toLong()
+
+    private fun hold(ms: Long) {
+        Prefs.setNumber("n:kidWaitBoot", boot)
+        Prefs.setNumber("n:kidWaitFrom", SystemClock.elapsedRealtime())
+        Prefs.setNumber("n:kidWaitMs", ms)
+    }
+
+    private fun waiting(): Long = Waits.left(Prefs.number("n:kidWaitMs"), Prefs.number("n:kidWaitFrom"), Prefs.number("n:kidWaitBoot") == boot, SystemClock.elapsedRealtime())
 
     fun lockAgain() { unlockedUntil = 0 }
 

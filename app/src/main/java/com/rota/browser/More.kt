@@ -184,6 +184,26 @@ class SnoozeJob : JobService() {
     override fun onStopJob(p: JobParameters) = true
 }
 
+/**
+ * If the system or a swipe ends the private window without warning, it can't clean up after itself. This looks a quarter
+ * of an hour later (and again while it is open), so its cache doesn't lie there until Rota is opened the next time.
+ */
+class SweepJob : JobService() {
+    override fun onStartJob(p: JobParameters): Boolean {
+        io {
+            val open = App.privateRunning()
+            if (!open) App.wipePrivateFiles()
+            ui { if (open) plan(this); jobFinished(p, false) }
+        }
+        return true
+    }
+    override fun onStopJob(p: JobParameters) = true
+
+    companion object {
+        fun plan(c: Context) { c.getSystemService(JobScheduler::class.java).schedule(JobInfo.Builder(72, ComponentName(c, SweepJob::class.java)).setMinimumLatency(15 * 60000L).setOverrideDeadline(30 * 60000L).setPersisted(true).build()) }
+    }
+}
+
 class SnoozeScreen(act: BrowserActivity) : ListScreen(act, "Sonraya bıraktıkların", "clock", "Bir sayfadayken Menü → Araçlar → Sonra hatırlat.") {
     override fun query(q: String): List<Any> = Snooze.all().filter { q.isEmpty() || it.title.contains(q, true) || it.url.contains(q, true) }
     override fun line(r: Any): View? {
@@ -535,13 +555,11 @@ class Welcome(act: BrowserActivity) : Layer(act) {
 
 fun whatsNew(act: BrowserActivity) = Sheet(act, t("Rota %s: neler yeni", act.version)) {
     for ((i, n, s) in listOf(
-        Triple("vpn", "VPN", "Rota’nın kendi VPN’i: sunucunu ekle, tek dokunuşla bağlan"),
-        Triple("card", "Kartlar ve bilgilerim", "Ödeme kartını ve adresini kilit altında sakla, tek dokunuşla doldur"),
-        Triple("shield", "Güvenlik merkezi", "Bütün korumalar tek yerde"),
-        Triple("clock", "Sonra hatırlat", "Sekmeyi kapat, istediğin saatte geri gelsin"),
-        Triple("focus", "Odak modu", "Dikkatini dağıtan siteler bir süre açılmasın"),
-        Triple("book", "Haber akışı", "Sevdiğin sitelerin yeni yazıları tek listede"),
-        Triple("note", "Yazı kurtarma", "Yazdığın uzun yazılar sekme kapansa da kaybolmaz"),
+        Triple("sparkle", "LixueStudio açılış ekranı", "İstemezsen Ayarlar → Genel’den kapat"),
+        Triple("search", "Ana ekranda arama çubuğu", "Rota’yı açmadan yaz ya da konuş: Ayarlar → Genel"),
+        Triple("child", "Çocuk modu", "Yanlış PIN beklemesi, telefonun saati değiştirilse de kısalmıyor"),
+        Triple("incognito", "Gizli sekme", "Rota zorla kapansa da kalan izler kendiliğinden silinir"),
+        Triple("warn", "Uyarılar", "Güvenli düğme önde; indirilen dosyanın gerçek adı görünür"),
     )) body.addView(act.listRow(i, t(n), t(s), plate = true).apply { isClickable = false; background = null }, lp(MATCH, WRAP))
     buttons("Güzel") { }
 }.show()

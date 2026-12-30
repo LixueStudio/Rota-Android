@@ -1,0 +1,4 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@android:color/black"/>
+    <item android:drawable="@drawable/lixue_mark" android:width="96dp" android:height="96dp" android:gravity="center"/>
+</layer-list>

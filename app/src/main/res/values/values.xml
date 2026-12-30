@@ -2,6 +2,10 @@
     <string name="app_name" translatable="false">Rota</string>
     <string name="app_private" translatable="false">Rota Gizli</string>
     <string name="search_with">Rota’da ara</string>
+    <string name="widget_name">Rota arama çubuğu</string>
+    <string name="widget_about">Yazarak ya da sesle ara, gizli sekme aç</string>
+    <string name="widget_search">Rota’da ara</string>
+    <string name="widget_speak">Sesle ara</string>
     <string name="sc_new">Yeni sekme</string>
     <string name="sc_private">Gizli sekme</string>
     <style name="Rota" parent="android:Theme.Material.NoActionBar">
@@ -10,6 +14,8 @@
         <item name="android:navigationBarColor">@android:color/transparent</item>
         <item name="android:windowLightStatusBar">false</item>
     </style>
+    <!-- The start of Rota: the studio's mark on black until the first picture is ready (Intro.kt goes on from there) -->
+    <style name="Rota.Start"><item name="android:windowBackground">@drawable/start</item></style>
     <!-- WebView darkens pages only when its own context is a dark theme -->
     <style name="WebLight" parent="android:Theme.Material.Light.NoActionBar"/>
     <style name="WebDark" parent="android:Theme.Material.NoActionBar"/>

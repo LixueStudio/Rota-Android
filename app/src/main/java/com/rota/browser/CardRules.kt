@@ -45,3 +45,8 @@ object CardRules {
 
     fun expired(m: Int, y: Int, now: Calendar = Calendar.getInstance()) = y * 12 + m < now.get(Calendar.YEAR) * 12 + now.get(Calendar.MONTH) + 1
 }
+
+object Waits {
+    /** What is left of a wait of [ms] begun at [from] (time since switching on), now being [now]; [same]: not restarted since. */
+    fun left(ms: Long, from: Long, same: Boolean, now: Long): Long = (ms - (now - if (same) from else 0L)).coerceIn(0L, ms.coerceAtLeast(0L))
+}

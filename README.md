@@ -19,6 +19,7 @@ Telefonlar için reklam engelleyen, sade ve hızlı bir web tarayıcısı. Ücre
 - Şifreleri ve ödeme kartlarını telefonun kendi anahtarıyla şifreli saklar, ekran kilidiyle açar
 - Gizli sekme, okuma modu, gece modu, notlar, okuma listesi, sayfa ve fiyat takibi
 - WireGuard ile VPN: kendi sunucunun dosyasını ya da karekodunu eklersin (Android 9 ve üstü). İçinde hazır sunucu yoktur
+- Telefonun ana ekranı için arama çubuğu: yaz, konuş ya da gizli sekme aç
 - Çocuk modu, odak modu, şifreli yedek, ev ağında bilgisayardaki Rota ile eşitleme
 
 ## Gizlilik
@@ -39,4 +40,4 @@ Rota is a small, free web browser for Android 8 and later with ad and tracker bl
 
 ## Lisans
 
-GPL-3.0, bkz. [LICENSE](LICENSE). `readability.js` Mozilla Readability'dir (Apache 2.0). WireGuard, Jason A. Donenfeld'in tescilli markasıdır; Rota'nın WireGuard projesiyle bağı yoktur.
+GPL-3.0, bkz. [LICENSE](LICENSE). `readability.js` Mozilla Readability'dir (Apache 2.0). Açılış ekranındaki harfler Barlow yazı tipindendir (SIL Open Font License 1.1). WireGuard, Jason A. Donenfeld'in tescilli markasıdır; Rota'nın WireGuard projesiyle bağı yoktur.
